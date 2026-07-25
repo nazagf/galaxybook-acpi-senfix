@@ -1,0 +1,33 @@
+=== post-fix vie 24 jul 2026 12:14:04 -03 ===
+kernel      7.1.4-arch1-1
+BIOS        P10CFL.031.250901.HQ 09/01/2025
+uptime      3444s
+
+--- SSDT senfix ---
+loaded      yes  (SENFIX, 259 bytes)
+unit        enabled / active / condition=yes
+loads at    8.978102s into boot
+
+--- thermal zones ---
+thermal_zone0   SNS1               = 25050
+thermal_zone1   SNS2               = 25050
+thermal_zone2   SNS3               = 50
+thermal_zone3   INT3400 Thermal    = 20000
+thermal_zone4   TCPU               = 38000
+thermal_zone5   TCPU_PCI           = 38000
+thermal_zone6   x86_pkg_temp       = 38000
+thermal_zone7   iwlwifi_1          = 33000
+
+--- CPU freq ---
+cpu MHz		: 602.721
+cpu MHz		: 1683.025
+cpu MHz		: 400.278
+cpu MHz		: 400.000
+
+--- SEN1 errors this boot ---
+0
+
+--- per-boot comparison (SEN1) ---
+boot -2   5617 min   180   no fix
+boot -1      4 min     4   no fix
+boot  0   57 min       0   WITH fix

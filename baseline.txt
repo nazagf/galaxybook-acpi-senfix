@@ -1,0 +1,16 @@
+=== baseline jue 23 jul 2026 22:32:31 -03 ===
+thermal_zone0 SNS1 = 26050
+thermal_zone1 SNS2 = 28050
+thermal_zone2 INT3400 Thermal = 20000
+thermal_zone3 SNS3 = 50
+thermal_zone4 TCPU = 41000
+thermal_zone5 TCPU_PCI = 41000
+thermal_zone6 x86_pkg_temp = 41000
+thermal_zone7 iwlwifi_1 = 31000
+--- CPU freq ---
+cpu MHz		: 1183.668
+cpu MHz		: 399.438
+cpu MHz		: 421.942
+cpu MHz		: 411.763
+--- SEN1 errors, last 2h ---
+10

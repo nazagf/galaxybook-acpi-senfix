@@ -1,0 +1,17 @@
+[Unit]
+Description=SSDT senfix - workaround for the SEN/SNS firmware typo on Samsung 750XFG
+Documentation=https://github.com/nazagf/galaxybook-acpi-senfix
+ConditionPathExists=/etc/acpi/senfix.aml
+ConditionPathExists=!/sys/kernel/config/acpi/table/senfix
+Requires=sys-kernel-config.mount
+After=sys-kernel-config.mount
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/bin/modprobe acpi_configfs
+ExecStart=/usr/bin/mkdir -p /sys/kernel/config/acpi/table/senfix
+ExecStart=/usr/bin/cp /etc/acpi/senfix.aml /sys/kernel/config/acpi/table/senfix/aml
+
+[Install]
+WantedBy=multi-user.target
